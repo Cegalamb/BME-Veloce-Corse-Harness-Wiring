@@ -5017,6 +5017,19 @@
 				)
 			)
 		)
+		(symbol "UC_Bridge_1_1"
+			(rectangle
+				(start -6.35 9.525)
+				(end 6.35 -9.525)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
 		(embedded_fonts no)
 	)
 	(symbol "VC_Screen"

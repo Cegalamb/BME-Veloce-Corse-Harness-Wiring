@@ -8,7 +8,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "1.3.1"
+      "sch_revision": "1.5.2"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -438,7 +438,7 @@
   "sheets": [
     [
       "2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb",
-      "Full_wiring_diagramm"
+      "Full_wiring_diagram"
     ]
   ],
   "text_variables": {},
