@@ -15446,7 +15446,7 @@
 			(uuid "90f5b391-e46b-4ed2-8bd2-a4efdd349ca3")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J16")
 					(unit 1)
@@ -15538,7 +15538,7 @@
 			(uuid "a93b5728-9774-4c4d-b1c2-0c6136b4392d")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J5")
 					(unit 1)
@@ -15616,7 +15616,7 @@
 			(uuid "f4d4350b-2b3b-493b-b47f-37343ba27492")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "M1")
 					(unit 1)
@@ -15697,7 +15697,7 @@
 			(uuid "42e3f687-566b-4291-b0c4-e87fe0084c25")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "K3")
 					(unit 1)
@@ -15778,7 +15778,7 @@
 			(uuid "3be07b35-af2c-4680-bdb1-177b532cca8d")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "BT1")
 					(unit 1)
@@ -15861,7 +15861,7 @@
 			(uuid "2f3316c5-e16b-4cbf-8478-c86768baa45a")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J11")
 					(unit 1)
@@ -15942,7 +15942,7 @@
 			(uuid "1d90b39c-bb74-47c8-854a-19c240a43d7f")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "C1")
 					(unit 1)
@@ -16025,7 +16025,7 @@
 			(uuid "33a4b3af-daea-4ef4-9505-fa10a88840f1")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J29")
 					(unit 1)
@@ -16112,7 +16112,7 @@
 			(uuid "d3e715de-2e37-4fb0-8a96-4b87e7075e65")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J57")
 					(unit 1)
@@ -16194,7 +16194,7 @@
 			(uuid "8a99704b-5bf2-4304-bbe0-46bc5f59eff1")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J31")
 					(unit 1)
@@ -16276,7 +16276,7 @@
 			(uuid "dd321e5a-6d6b-4a99-9747-f1108576970e")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J35")
 					(unit 1)
@@ -16367,7 +16367,7 @@
 			(uuid "50df9264-e9bb-47a4-9471-f32ce3467832")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "U2")
 					(unit 1)
@@ -16447,7 +16447,7 @@
 			(uuid "2aedc697-fdd8-4cef-99a1-07954dff0d22")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J12")
 					(unit 1)
@@ -16531,7 +16531,7 @@
 			(uuid "e2f3e0bd-df26-42e7-bae2-100775e8de6e")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "U3")
 					(unit 1)
@@ -16618,7 +16618,7 @@
 			(uuid "e028fb25-36b1-417f-a4b8-391f3e832300")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J58")
 					(unit 1)
@@ -16791,7 +16791,7 @@
 			(uuid "5f66c868-930b-4f44-94b6-47eda8e88960")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J4")
 					(unit 1)
@@ -16874,7 +16874,7 @@
 			(uuid "5153dc91-33fc-4470-bd20-6af54563272b")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J10")
 					(unit 1)
@@ -16957,7 +16957,7 @@
 			(uuid "be5b6652-9db8-41d7-8c1c-d4931adb5eee")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J20")
 					(unit 1)
@@ -17040,7 +17040,7 @@
 			(uuid "d7c3f423-c58c-4c1b-b49c-9e3d062c78ef")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J23")
 					(unit 1)
@@ -17121,7 +17121,7 @@
 			(uuid "88345228-ca7a-4f85-ac81-dbca50653c38")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "M2")
 					(unit 1)
@@ -17202,7 +17202,7 @@
 			(uuid "4098495f-7979-4587-b403-53ead62129ff")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "L1")
 					(unit 1)
@@ -17285,7 +17285,7 @@
 			(uuid "3bb409cd-de0e-48e1-95e3-741a5d1b0d0a")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J28")
 					(unit 1)
@@ -17367,7 +17367,7 @@
 			(uuid "84b8fa62-7b00-4770-b778-25dd3d7237f3")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J34")
 					(unit 1)
@@ -17455,7 +17455,7 @@
 			(uuid "92342e09-f051-436f-9cae-50c1232e1a0f")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "K2")
 					(unit 1)
@@ -17534,7 +17534,7 @@
 			(uuid "2391fe66-b6c1-4080-8c59-810d7d82288d")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J7")
 					(unit 1)
@@ -17621,7 +17621,7 @@
 			(uuid "e8b8f100-c6ae-4129-93ac-bfeb46a37af0")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "SW1")
 					(unit 1)
@@ -17698,7 +17698,7 @@
 			(uuid "ac98d4ea-85aa-4a38-8b16-78e09bc02299")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J21")
 					(unit 1)
@@ -17775,7 +17775,7 @@
 			(uuid "4f7403be-9de8-4923-a35e-18184b329570")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J6")
 					(unit 1)
@@ -17857,7 +17857,7 @@
 			(uuid "ba975aa2-8742-4b59-9516-9a0d10f78495")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J32")
 					(unit 1)
@@ -17939,7 +17939,7 @@
 			(uuid "6c3086d6-79fd-49ac-b11a-0f863c2b1dda")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J15")
 					(unit 1)
@@ -18021,7 +18021,7 @@
 			(uuid "7f1010d3-40d9-408b-bf10-7dde449fd5b6")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J33")
 					(unit 1)
@@ -18112,7 +18112,7 @@
 			(uuid "03d36aa6-8d19-4e16-b241-369359f78136")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "K1")
 					(unit 1)
@@ -18195,7 +18195,7 @@
 			(uuid "9fff16b4-7799-4d39-9d2b-2070d851b347")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J38")
 					(unit 1)
@@ -18294,7 +18294,7 @@
 			(uuid "5962d567-0bd4-4644-8496-90b82327d787")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "U5")
 					(unit 1)
@@ -18378,7 +18378,7 @@
 			(uuid "edae6071-55f0-47ac-b492-e6cb7e6d61ad")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "U4")
 					(unit 1)
@@ -18459,7 +18459,7 @@
 			(uuid "e23af44d-e198-4f79-ab82-f50b13e97e53")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "TH2")
 					(unit 1)
@@ -18536,7 +18536,7 @@
 			(uuid "e34cb79d-59d8-4ca1-9485-b667ae2fdcf7")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J9")
 					(unit 1)
@@ -18623,7 +18623,7 @@
 			(uuid "3aa07eda-4438-42b8-89c4-830b1945a0f0")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J19")
 					(unit 1)
@@ -18705,7 +18705,7 @@
 			(uuid "800ec866-70d2-452c-a879-085dd012cbe4")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J14")
 					(unit 1)
@@ -18795,7 +18795,7 @@
 			(uuid "487738a8-c793-4fd2-9781-f21d3e26f27b")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "U1")
 					(unit 1)
@@ -18882,7 +18882,7 @@
 			(uuid "79753cb7-cc3d-42ad-b553-031667f002f5")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "U6")
 					(unit 1)
@@ -18966,7 +18966,7 @@
 			(uuid "dac02f8c-f94a-492e-9cbe-d0524d713fc5")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "R2")
 					(unit 1)
@@ -19139,7 +19139,7 @@
 			(uuid "6dd96403-5777-4059-ac92-e1e1c57f9121")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J1")
 					(unit 1)
@@ -19216,7 +19216,7 @@
 			(uuid "419d8f89-5be9-4e67-9db5-293ffba17280")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J22")
 					(unit 1)
@@ -19293,7 +19293,7 @@
 			(uuid "ebdedf8d-9c0b-4ab7-8d43-0b5b42c8d4cf")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J40")
 					(unit 1)
@@ -19374,7 +19374,7 @@
 			(uuid "3f52bade-d968-4cac-92d1-69262b72f91b")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "R1")
 					(unit 1)
@@ -19453,7 +19453,7 @@
 			(uuid "aac9d656-8944-4a1a-a6b2-0975052fc6b5")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J24")
 					(unit 1)
@@ -19534,7 +19534,7 @@
 			(uuid "4d25ddaf-341a-4795-931f-7f5201100fe1")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "G1")
 					(unit 1)
@@ -19615,7 +19615,7 @@
 			(uuid "0f2803d2-8a8f-4564-98df-68f607ae4636")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "TH1")
 					(unit 1)
@@ -19694,7 +19694,7 @@
 			(uuid "077fe5b0-7308-45a0-8958-1f21b969a56d")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J41")
 					(unit 1)
@@ -19777,7 +19777,7 @@
 			(uuid "01b5228e-e251-4eae-96c4-b82d91dac98f")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J27")
 					(unit 1)
@@ -19864,7 +19864,7 @@
 			(uuid "3b8f703c-c261-4b83-8f1d-4f6378b752d6")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J18")
 					(unit 1)
@@ -19951,7 +19951,7 @@
 			(uuid "e569131d-2f1a-48dc-8b55-a9e79faa3e2e")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "U7")
 					(unit 1)
@@ -20028,7 +20028,7 @@
 			(uuid "4c794788-a4d8-4c80-9555-df18c9475dae")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J8")
 					(unit 1)
@@ -20106,7 +20106,7 @@
 			(uuid "84b7018a-40e5-4218-a300-5b65ce6a32ab")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "#PWR01")
 					(unit 1)
@@ -20184,7 +20184,7 @@
 			(uuid "fe3c680c-cb33-4b26-aa11-3bf690950031")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "T1")
 					(unit 1)
@@ -20263,7 +20263,7 @@
 			(uuid "0666f6ca-7745-4765-8a0d-838dcbd53125")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J25")
 					(unit 1)
@@ -20355,7 +20355,7 @@
 			(uuid "dac998b4-3496-4710-9ca8-ee02951a639d")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J17")
 					(unit 1)
@@ -20437,7 +20437,7 @@
 			(uuid "c0d84710-8b52-45b7-94bf-4cf8df3f73e9")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J13")
 					(unit 1)
@@ -20455,7 +20455,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e5e35f7e-94be-4270-8e51-4bbe0b9799e4")
 		(property "Reference" "#PWR02"
 			(at 93.98 189.23 0)
@@ -20468,8 +20467,8 @@
 				)
 			)
 		)
-		(property "Value" "GNDCHASIS"
-			(at 93.853 187.96 0)
+		(property "Value" "GNDCHASSIS"
+			(at 93.472 187.706 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20515,7 +20514,7 @@
 			(uuid "6f24f0c0-a7f8-4cd5-9c3a-3d0d8f1d17c4")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "#PWR02")
 					(unit 1)
@@ -20598,7 +20597,7 @@
 			(uuid "b722e4b9-bba9-4dbf-b9ef-6e90947ee547")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J37")
 					(unit 1)
@@ -20681,7 +20680,7 @@
 			(uuid "e2ebb176-58a8-4151-a40e-19c1cdad45f5")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J36")
 					(unit 1)
@@ -20763,7 +20762,7 @@
 			(uuid "f253975a-9b79-4513-b6b1-e783041490f9")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J2")
 					(unit 1)
@@ -20845,7 +20844,7 @@
 			(uuid "4406a4f8-a5b6-4e2b-a1a7-2b1c705330ab")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J30")
 					(unit 1)
@@ -20928,7 +20927,7 @@
 			(uuid "64a82a12-14e0-4edf-bf0c-8346722fe329")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J39")
 					(unit 1)
@@ -21011,7 +21010,7 @@
 			(uuid "bafc3b6e-1e59-4ed4-8fa6-d8f5026205d0")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J26")
 					(unit 1)
@@ -21092,7 +21091,7 @@
 			(uuid "75570d2d-1345-42d6-9374-58d286a0cca9")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "F1")
 					(unit 1)
@@ -21174,7 +21173,7 @@
 			(uuid "afebd43d-e532-48fd-a2ea-02c0e9818c00")
 		)
 		(instances
-			(project "Engine Wiring Diagram"
+			(project "Engine_Wiring_Diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "J3")
 					(unit 1)

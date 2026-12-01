@@ -7,7 +7,7 @@
 	(title_block
 		(title "Pálya motor teljes kötési rajza")
 		(date "2026-12-01")
-		(rev "1.5.2")
+		(rev "1.5.3")
 		(company "BME Veloce Corse")
 		(comment 1 "Tervezte: Ceglédi Péter")
 	)
@@ -15206,16 +15206,6 @@
 		)
 		(uuid "1f9093a4-9e5d-463d-ace1-0f1cd7c8c125")
 	)
-	(text "Control wire, FL malfunction lamp"
-		(exclude_from_sim no)
-		(at 302.26 229.108 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "2415a9ad-0a4b-4fc1-8fe5-922ad5fe2ffa")
-	)
 	(text "Fuel_Pump_Assembled\n"
 		(exclude_from_sim no)
 		(at 303.276 341.884 0)
@@ -15852,17 +15842,6 @@
 			(type default)
 		)
 		(uuid "0a1f0df1-2d2f-4d76-904b-be8b8c6b9a9d")
-	)
-	(wire
-		(pts
-			(xy 273.05 262.89) (xy 303.53 262.89)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-			(color 194 194 194 1)
-		)
-		(uuid "0a4ed700-ff98-48e0-9d72-37d6173df14c")
 	)
 	(wire
 		(pts
@@ -18680,17 +18659,6 @@
 	)
 	(wire
 		(pts
-			(xy 303.53 262.89) (xy 303.53 209.55)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-			(color 194 194 194 1)
-		)
-		(uuid "c98d5147-bd66-47ec-9da2-eca43901b954")
-	)
-	(wire
-		(pts
 			(xy 332.74 370.84) (xy 332.74 373.38)
 		)
 		(stroke
@@ -19348,16 +19316,6 @@
 			(color 255 0 0 1)
 		)
 		(uuid "fe6fb602-91fb-4a5b-a9a4-044dd94e6e17")
-	)
-	(label "wh"
-		(at 303.53 254 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "030576c0-905a-4bc8-aeff-61b4020eac96")
 	)
 	(label "bl"
 		(at 415.29 311.15 90)
@@ -21905,7 +21863,7 @@
 		(dnp no)
 		(uuid "3fb45a43-6703-4ae6-914d-cebba72088ef")
 		(property "Reference" "J4"
-			(at 379.73 205.486 90)
+			(at 371.094 207.264 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21916,6 +21874,7 @@
 		)
 		(property "Value" "Conn_01x33_Socket"
 			(at 379.73 208.026 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25010,7 +24969,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "aa553bde-d5d4-4009-bbcc-bc20507c297b")
 		(property "Reference" "#PWR02"
 			(at 110.49 341.63 0)
@@ -25023,14 +24981,15 @@
 				)
 			)
 		)
-		(property "Value" "GNDCHASIS"
-			(at 110.363 340.36 0)
+		(property "Value" "GNDCHASSIS"
+			(at 103.124 340.868 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -25177,7 +25136,7 @@
 		(dnp no)
 		(uuid "ad1482db-02ce-4b8d-8e94-08a56c47b975")
 		(property "Reference" "J1"
-			(at 377.952 199.898 90)
+			(at 371.348 201.168 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25188,6 +25147,7 @@
 		)
 		(property "Value" "Conn_01x33_Pin"
 			(at 377.952 202.438 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
