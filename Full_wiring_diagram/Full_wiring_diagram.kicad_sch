@@ -10296,6 +10296,30 @@
 				)
 				(polyline
 					(pts
+						(xy 1.27 -1.27) (xy -0.635 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -3.81) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
 						(xy 2.54 1.27) (xy 2.54 1.905) (xy 1.905 2.54) (xy 1.905 4.445) (xy 2.54 5.08)
 					)
 					(stroke
@@ -10331,30 +10355,6 @@
 				(polyline
 					(pts
 						(xy 2.54 -3.81) (xy 2.54 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.175 -1.27) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.175 -3.81) (xy 3.175 1.27)
 					)
 					(stroke
 						(width 0)
@@ -15677,6 +15677,16 @@
 	)
 	(wire
 		(pts
+			(xy 502.92 143.51) (xy 502.92 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "023bcde4-5503-45cf-94ee-145ab654128e")
+	)
+	(wire
+		(pts
 			(xy 472.44 60.96) (xy 472.44 67.31)
 		)
 		(stroke
@@ -16182,6 +16192,17 @@
 	)
 	(wire
 		(pts
+			(xy 501.65 154.94) (xy 501.65 153.67)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 98 42 15 1)
+		)
+		(uuid "21210422-4ffd-4f5c-80aa-648bcfe59a8e")
+	)
+	(wire
+		(pts
 			(xy 326.39 209.55) (xy 326.39 274.32)
 		)
 		(stroke
@@ -16265,6 +16286,16 @@
 			(color 255 153 0 1)
 		)
 		(uuid "24b5b947-7621-4d8a-920a-5357ce1d03f8")
+	)
+	(wire
+		(pts
+			(xy 499.11 142.24) (xy 499.11 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24cdf9d7-85e0-4ee7-bb5c-8e404e9eb399")
 	)
 	(wire
 		(pts
@@ -16596,17 +16627,6 @@
 			(type default)
 		)
 		(uuid "37df5957-31dc-4949-8be1-66ed9a0e9834")
-	)
-	(wire
-		(pts
-			(xy 562.61 154.94) (xy 502.92 154.94)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-			(color 98 42 15 1)
-		)
-		(uuid "37e47054-8222-4812-a8e5-723b03767eb2")
 	)
 	(wire
 		(pts
@@ -17051,17 +17071,6 @@
 	)
 	(wire
 		(pts
-			(xy 499.11 156.21) (xy 499.11 142.24)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-			(color 255 153 0 1)
-		)
-		(uuid "4fa960d6-3000-4d42-ac4c-d7fde266e0d9")
-	)
-	(wire
-		(pts
 			(xy 457.2 60.96) (xy 457.2 67.31)
 		)
 		(stroke
@@ -17090,17 +17099,6 @@
 			(type default)
 		)
 		(uuid "515a1d55-0c83-4a54-b00a-eb107ea09d29")
-	)
-	(wire
-		(pts
-			(xy 502.92 154.94) (xy 502.92 142.24)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-			(color 98 42 15 1)
-		)
-		(uuid "51b5faa0-2f7b-45d2-a9db-5045d3f45e7b")
 	)
 	(wire
 		(pts
@@ -18788,6 +18786,16 @@
 	)
 	(wire
 		(pts
+			(xy 501.65 143.51) (xy 502.92 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4a800d3-1bf6-4a8e-a0e9-9268b52476bb")
+	)
+	(wire
+		(pts
 			(xy 403.86 345.44) (xy 403.86 356.87)
 		)
 		(stroke
@@ -18880,6 +18888,17 @@
 			(type default)
 		)
 		(uuid "d922841c-270f-446e-b7c8-474c82f97f2c")
+	)
+	(wire
+		(pts
+			(xy 499.11 153.67) (xy 499.11 156.21)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "d9d27f94-3013-4751-bd44-754df02ad7ad")
 	)
 	(wire
 		(pts
@@ -19179,6 +19198,17 @@
 			(color 98 42 15 1)
 		)
 		(uuid "f5990d14-dc4a-41ad-b4a9-927c3e96f577")
+	)
+	(wire
+		(pts
+			(xy 501.65 154.94) (xy 562.61 154.94)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 98 42 15 1)
+		)
+		(uuid "f5d6e110-98b4-4a77-aa69-8f7f2882a179")
 	)
 	(wire
 		(pts
@@ -23482,6 +23512,88 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Socket")
+		(at 501.65 148.59 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6dd4b99d-d3b2-414b-8e6f-797f085da85c")
+		(property "Reference" "J16"
+			(at 501.904 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x02_Socket"
+			(at 502.92 149.2249 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 501.65 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 501.65 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 501.65 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "96bfed89-b288-4d61-bcd5-65dec07fcecc")
+		)
+		(pin "1"
+			(uuid "7f69fde4-ad28-4900-9768-bf43a0df7bf1")
+		)
+		(instances
+			(project "Full_wiring_diagram"
+				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
+					(reference "J16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Socket")
 		(at 386.08 364.49 90)
 		(unit 1)
 		(body_style 1)
@@ -27428,6 +27540,88 @@
 			(project "Full_wiring_diagram"
 				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
 					(reference "U11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 501.65 148.59 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ff9dbff3-f072-47cd-a2ef-827a291e84f4")
+		(property "Reference" "J5"
+			(at 502.158 151.892 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 497.84 147.9551 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 501.65 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 501.65 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 501.65 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0b53fb11-31c4-4d5e-b69e-5c3d50a0c26a")
+		)
+		(pin "1"
+			(uuid "ddcb2c8f-0b2a-4b80-bfa4-ca0a94a3ad8f")
+		)
+		(instances
+			(project "Full_wiring_diagram"
+				(path "/2133b7e9-67ba-49ce-a5e3-0a85b8b0bcfb"
+					(reference "J5")
 					(unit 1)
 				)
 			)
